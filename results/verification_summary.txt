@@ -1,0 +1,16 @@
+REPRODUCIBILITY CHECKS - IEEE LATAMT MANUSCRIPT 11012
+===================================================
+PASS  Table III strict matrix: 24 records, 15 numeric / 9 ND.
+PASS  Exactly two complete city profiles: Medellín and León.
+PASS  Assessor subset: n=15; 14 exact matches (93.3333%); 9 ND excluded.
+PASS  Linear weighted Cohen kappa = 0.776119403 (manuscript rounded 0.776).
+PASS  Table IV: equal 0.625, institutional 0.675, infrastructure 0.600, market 0.575.
+PASS  Table V: all six manuscript values under each of forced/stress matrices.
+PASS  Full 48 exploratory values matched workbook V31 cached results.
+PASS  Exactly five hypothetical 2 -> 1 stress modifications.
+
+IMPORTANT SCIENTIFIC LIMITS:
+- ND is not zero or a low rating. Strict matrix does not allow full six-city ranking.
+- Forced/stress values are hypothetical, not observed municipal data.
+- Kappa describes ONLY jointly numeric assessor ratings, not all 24 records.
+- External documentary sources and copyright permissions have not been independently validated.

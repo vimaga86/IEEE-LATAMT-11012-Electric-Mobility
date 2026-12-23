@@ -1,0 +1,10 @@
+INSTRUCCIONES (IEEE LATAMT 11012)
+
+1. Revisa y aprueba los archivos y la divulgación de las notas y URLs del archivo data/municipal_ratings_2024.csv.
+2. Abre https://github.com/new, crea un repositorio público, por ejemplo IEEE-LATAMT-11012-Electric-Mobility.
+3. Descomprime este ZIP EN TU COMPUTADOR y carga a GitHub SU CONTENIDO (README.md, data/, scripts/, results/, municipal_assessment_2024.xlsx). No subas el ZIP sin descomprimir como único archivo.
+4. Comprueba que los archivos sean visibles en GitHub.
+5. En tu equipo, ejecuta python scripts/reproduce_results.py desde la carpeta raíz y verifica que todas las comprobaciones digan PASS.
+6. Copia la URL real del repositorio. Prepara un PDF de una sola página con título, ID 11012 y el enlace; esa es la página PDF que exige IEEE en su plataforma.
+7. Los datos forzados o de estrés son HIPÓTESIS, no evidencia municipal. No alteres ND en la matriz estricta.
+8. Confirma la autorización de los autores para hacer público el material y define la licencia apropiada si desean agregarla.

@@ -1,0 +1,5 @@
+scenario,PP,CI,SP,PR
+Equal,0.25,0.25,0.25,0.25
+Institution-oriented,0.35,0.2,0.35,0.1
+Infrastructure-oriented,0.2,0.4,0.2,0.2
+Market-oriented,0.15,0.3,0.15,0.4

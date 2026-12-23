@@ -1,0 +1,25 @@
+record_id,municipality,country,dimension,strict_rating,forced_hypothesis,five_cell_stress_hypothesis,forced_confidence,stress_reduction_2_to_1,public_source_url,evidence_limitation
+T01,Pasto,Colombia,PP,2,2,2,V29 adjudicada,No,,Valor V29 sin actualización; sujeto a ratificación de autores
+T07,Pasto,Colombia,CI,ND,2,1,Baja,Yes,https://www.electromaps.com/es/puntos-carga/colombia/pasto/pasto/palermo-imagen-avenida-panamericana,Fecha de ficha ≠ funcionamiento ni acceso público en 2024.
+T25,Pasto,Colombia,SP,2,2,2,V29 adjudicada,No,https://www.pasto.gov.co/index.php/component/phocadownload/category/727-documentos-2022/767-rendicion-de-cuentas-2022?Itemid=101&download=23697%3Ainforme-preliminar-rendicion-cuentas-2022-v1,Valor V29 sin actualización; sujeto a ratificación de autores
+T31,Pasto,Colombia,PR,ND,2,1,Baja,Yes,https://www.electromaps.com/es/puntos-carga/colombia/pasto/pasto/palermo-imagen-avenida-panamericana,La titularidad del inmueble no prueba inversión/operación privada en 2024.
+T02,Bucaramanga,Colombia,PP,2,2,2,V29 adjudicada,No,https://transitobucaramanga.gov.co/dtb/wp-content/uploads/2024/01/RESOLUCION-627-2023.pdf,Valor V29 sin actualización; sujeto a ratificación de autores
+T08,Bucaramanga,Colombia,CI,2,2,2,V29 adjudicada,No,,Valor V29 sin actualización; sujeto a ratificación de autores
+T26,Bucaramanga,Colombia,SP,2,2,2,V29 adjudicada,No,,Valor V29 sin actualización; sujeto a ratificación de autores
+T32,Bucaramanga,Colombia,PR,ND,1,1,Baja,No,https://blog.fullcarro.com/col/bucaramanga/directorio-bucaramanga/estaciones-de-carga-de-vehiculos-electricos-en-bucaramanga/,Búsqueda no exhaustiva: no encontrar inversión privada no prueba cero.
+T03,Medellín,Colombia,PP,2,2,2,V29 adjudicada,No,https://www.medellin.gov.co/ndesarrollo/wp-content/uploads/2024/07/Acuerdo-003-de-2024-PDD_compressed.pdf,Valor V29 sin actualización; sujeto a ratificación de autores
+T09,Medellín,Colombia,CI,2,2,2,V29 adjudicada,No,,Valor V29 sin actualización; sujeto a ratificación de autores
+T27,Medellín,Colombia,SP,3,3,3,V29 adjudicada,No,https://www.metrodemedellin.gov.co/hubfs/Inversionistas/estados-financieros-diciembre-31-2025.pdf,Valor V29 sin actualización; sujeto a ratificación de autores
+T33,Medellín,Colombia,PR,2,2,2,V29 adjudicada,No,https://theicct.org/publication/pilotos-de-buses-electricos-en-el-sistema-de-transporte-colectivo-de-la-ciudad-de-medellin-sept24/,Valor V29 sin actualización; sujeto a ratificación de autores
+T04,Guadalajara,Mexico,PP,ND,2,1,Media-baja,Yes,https://transparencia.guadalajara.gob.mx/sites/default/files/GacetaTomoVEjemplar9Secc8aSeptiembre25-2024.pdf,"Norma de seguridad/micromovilidad, no promoción de autos BEV ni infraestructura."
+T10,Guadalajara,Mexico,CI,ND,2,1,Baja,Yes,https://www.electromaps.com/es/puntos-carga/mexico/jalisco/guadalajara/pannamara-guadalajara-avenida-de-las-americas,No consta operación pública y vigencia en diciembre de 2024.
+T28,Guadalajara,Mexico,SP,ND,2,2,Media,No,https://www.siteur.gob.mx/index.php/noticias/item/mi-transporte-electrico-celebra-segundo-ano-de-operaciones,Necesita recorrido/paradas dentro de Guadalajara en 2024 y regla de imputación de servicio estatal.
+T34,Guadalajara,Mexico,PR,ND,2,1,Baja,Yes,https://www.electromaps.com/es/puntos-carga/mexico/jalisco/guadalajara/pannamara-guadalajara-avenida-de-las-americas,No se identifica propietario/operador/inversor privado y su participación en 2024.
+T05,León,Mexico,PP,2,2,2,V29 adjudicada,No,https://leon.gob.mx/adminayuntamiento/archivos_gaceta/anexo-354-1313397251-Programa_de_Movilidad.pdf,Valor V29 sin actualización; sujeto a ratificación de autores
+T11,León,Mexico,CI,2,2,2,V29 adjudicada,No,,Valor V29 sin actualización; sujeto a ratificación de autores
+T29,León,Mexico,SP,2,2,2,V29 adjudicada,No,https://enterate.leon.gob.mx/un-leon-con-vision-de-futuro-para-el-transporte/,Valor V29 sin actualización; sujeto a ratificación de autores
+T35,León,Mexico,PR,2,2,2,V29 adjudicada,No,,Valor V29 sin actualización; sujeto a ratificación de autores
+T06,Querétaro,Mexico,PP,ND,1,1,Media-baja,No,https://pmd.municipiodequeretaro.gob.mx/img/PMD2021-2024.pdf,Un plan sin EV no excluye reglamentos o iniciativas municipales adicionales.
+T12,Querétaro,Mexico,CI,2,2,2,V29 adjudicada,No,,Valor V29 sin actualización; sujeto a ratificación de autores
+T30,Querétaro,Mexico,SP,ND,1,1,Baja,No,https://clusterindustrial.com.mx/sedesu-y-aeeq-trabajan-para-motivar-la-electromovilidad-en-queretaro/,Falta prueba negativa exhaustiva de toda intervención pública municipal.
+T36,Querétaro,Mexico,PR,2,2,2,V29 adjudicada,No,,Valor V29 sin actualización; sujeto a ratificación de autores
